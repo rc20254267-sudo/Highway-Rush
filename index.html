@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Highway Rush - Car Racing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <h1>🏁 Highway Rush</h1>
+    <section class="hud">
+      <div class="stat"><small>SCORE</small><strong id="score">0</strong></div>
+      <div class="stat"><small>BEST</small><strong id="best">0</strong></div>
+      <div class="stat"><small>SPEED</small><strong id="speed">0</strong></div>
+    </section>
+
+    <div class="game-wrap">
+      <canvas id="road" width="480" height="680" aria-label="Car racing game"></canvas>
+      <div class="overlay" id="intro">
+        <div class="panel">
+          <div class="emoji">🏎️</div>
+          <h2>HIGHWAY RUSH</h2>
+          <p>Dodge traffic, survive the highway and beat your high score!</p>
+          <p>Use ← → or A / D to steer.<br>On mobile, use the buttons below.</p>
+          <button id="start">START RACE</button>
+        </div>
+      </div>
+      <div class="overlay hidden" id="over">
+        <div class="panel">
+          <div class="emoji">💥</div>
+          <h2>RACE OVER!</h2>
+          <p>Your final score: <strong id="final">0</strong></p>
+          <button id="again">RACE AGAIN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="secondary" id="left" aria-label="Steer left">◀</button>
+      <button class="secondary" id="right" aria-label="Steer right">▶</button>
+    </div>
+    <div class="bottom-row">
+      <span>Controls: Arrow keys / A and D</span>
+      <button class="secondary" id="pause">Ⅱ PAUSE</button>
+    </div>
+    <p class="hint">Avoid the traffic. The longer you survive, the faster it gets!</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
